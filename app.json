@@ -1,5 +1,10 @@
 {
   "expo": {
+    "scheme": "catch-me-offline-fr",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
     "name": "catch-me-offline-fr",
     "slug": "catch-me-offline-fr",
     "version": "1.0.0",
@@ -24,7 +29,8 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
     }
   }
 }
